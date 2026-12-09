@@ -13,7 +13,7 @@ I build with React, Next.js, TypeScript and Supabase, and I work on the hardware
 ## Live work
 
 - **[SellFast POS and ERP](https://sellfast.magixa.tech)** — offline-first Arabic point of sale and inventory for shops, with per-business-type catalogs and a sync queue.
-- **[PharmaCare Desktop](https://github.com/abdullahprocom/PharmacyManagementSystem)** — pharmacy POS and inventory in Java 21, JavaFX and SQLite with FEFO stock handling. I led the team of seven.
+- **[PharmaCare Desktop](https://github.com/abdallah-egacyManagementSystem)** — pharmacy POS and inventory in Java 21, JavaFX and SQLite with FEFO stock handling. I led the team of seven.
 - **[DWD Smart Campus](https://dwd-edu.vercel.app)** — university platform with an AI assistant and GPS attendance.
 - **[Zatoona](https://z.magixa.tech)** — study platform with 765 practice questions for IT students.
 

@@ -1,3 +1,9 @@
+👨‍💻 My name is Abdallah Mohamed Ali from Egypt<br>
+🌳 I am 20 years old<br>
+🖥️ I have 5 years of experience in web programming, and 1 year in mobile apps and desktop apps<br>
+🎓 I hold an electronics diploma with a grade of 95.17%<br>
+🎥 I love technology, and I create programming courses on YouTube
+
 # Abdallah Mohamed Ali
 
 Web developer and IT student in Alexandria, Egypt. Founder of [Magixa](https://magixa.tech), a team of four developers building websites and business software for small businesses.

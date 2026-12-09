@@ -17,6 +17,14 @@ I build with React, Next.js, TypeScript and Supabase, and I work on the hardware
 - **[DWD Smart Campus](https://dwd-edu.vercel.app)** — university platform with an AI assistant and GPS attendance.
 - **[Zatoona](https://z.magixa.tech)** — study platform with 765 practice questions for IT students.
 
+## Google Developer Program 🏅
+
+<p>
+<a href="https://developers.google.com/profile/u/abdullahmohammed"><img src="https://img.shields.io/badge/Google_Developer_Program-15_badges-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Developer Program badges"></a> <img src="https://img.shields.io/badge/GDG-Alexandria_Member-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="GDG Alexandria member"> <img src="https://img.shields.io/badge/Build_with_Gemini-Track_1_Business_Builder-1A73E8?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Build with Gemini Track 1 Business Builder"> <img src="https://img.shields.io/badge/Build_with_Gemini-Track_3_App_Builder-1A73E8?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Build with Gemini Track 3 Software Developer App Builder"> <img src="https://img.shields.io/badge/Advent_of_Agents_2026-Days_1--9-34A853?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Advent of Agents 2026">
+</p>
+
+Badges earned on my [Google Developer Profile](https://developers.google.com/profile/u/abdullahmohammed): the Advent of Agents 2026 set (Days 1-9), Google Developer Group discovery, GDG Alexandria member, Google Developer Group member, Track 1 Business Builder and Track 3 Software Developer / App Builder from Build with Gemini, and Google Developer Program member since 2023.
+
 ## My links 🔗
 
 <a href="https://www.youtube.com/@Abdullah_mohammed_aly"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>

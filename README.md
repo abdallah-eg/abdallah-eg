@@ -13,7 +13,7 @@ I build with React, Next.js, TypeScript and Supabase, and I work on the hardware
 ## Live work
 
 - **[SellFast POS and ERP](https://sellfast-pos.vercel.app)** — offline-first Arabic point of sale and inventory for shops, with per-business-type catalogs and a sync queue.
-- **[PharmaCare Desktop](https://github.com/abdallah-egacyManagementSystem)** — pharmacy POS and inventory in Java 21, JavaFX and SQLite with FEFO stock handling. I led the team of seven.
+- **[PharmaCare Desktop](https://github.com/abdallah-eg/PharmacyManagementSystem)** — pharmacy POS and inventory in Java 21, JavaFX and SQLite with FEFO stock handling. I led the team of seven.
 - **[DWD Smart Campus](https://dwd-5dm.pages.dev)** — university platform with an AI assistant and GPS attendance.
 - **[Zatoona](https://zatoona-platform.pages.dev)** — study platform with 765 practice questions for IT students.
 - **[Portfolio](https://abdallah-mohamed.pages.dev)** — my CV, the live projects and how to reach me.
